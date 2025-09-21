@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meine Website</title>
+  <meta name="description" content="Kurzbeschreibung deiner Seite." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="container">
+    <nav class="nav">
+      <a class="logo" href="#">MEIN LOGO</a>
+      <div class="links">
+        <a href="#leistungen">Leistungen</a>
+        <a href="#ueber">Über mich</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+    </nav>
+    <section class="hero">
+      <h1>Willkommen auf meiner Website</h1>
+      <p>Diese Seite läuft kostenlos auf GitHub Pages 🚀</p>
+      <a class="btn" href="#kontakt">Jetzt anfragen</a>
+    </section>
+  </header>
+
+  <main class="container">
+    <section id="leistungen" class="grid">
+      <article class="card">
+        <h3>Leistung A</h3>
+        <p>Beschreibe hier kurz, was du anbietest.</p>
+      </article>
+      <article class="card">
+        <h3>Leistung B</h3>
+        <p>Noch eine Sache, die du gut kannst.</p>
+      </article>
+      <article class="card">
+        <h3>Leistung C</h3>
+        <p>Und eine dritte, falls du willst.</p>
+      </article>
+    </section>
+
+    <section id="ueber">
+      <h2>Über mich</h2>
+      <p>Schreibe hier 3–5 Sätze über dich, dein Projekt oder dein Unternehmen.</p>
+      <img src="assets/placeholder.jpg" alt="Platzhalterbild" class="heroimg">
+    </section>
+
+    <section id="kontakt">
+      <h2>Kontakt</h2>
+      <p><a class="btn" href="mailto:deinname@example.com?subject=Anfrage">E-Mail senden</a></p>
+      <form id="contactForm">
+        <label>Name <input required name="name" /></label>
+        <label>E-Mail <input type="email" required name="email" /></label>
+        <label>Nachricht <textarea required name="message"></textarea></label>
+        <button type="submit">Senden</button>
+        <small id="msg"></small>
+      </form>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© <span id="year"></span> Dein Name</p>
+    <p><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
